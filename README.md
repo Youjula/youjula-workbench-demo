@@ -1,24 +1,50 @@
-# Youjula Workbench 在线体验
+# Youjula Workbench · 在线体验
 
-**[打开在线体验](https://youjula.github.io/youjula-workbench-demo/)**
+**[中文体验](https://youjula.github.io/youjula-workbench-demo/?lang=zh)** · **[Try in English](https://youjula.github.io/youjula-workbench-demo/?lang=en)** · [English guide](#english-guide)
 
-不用安装 Obsidian，点下方的场景直接进入画板。建议用电脑打开。右上角的「切换示例」可以随时换一张画板，切回来时可继续编辑。
+把网页、笔记和待办放到同一张画板，连起相关素材，再导出带来源的 Markdown。直接用电脑浏览器打开，无需安装 Obsidian 或登录。
 
-| 选择画板 | 试试这个任务 |
+## 先试一张链接卡
+
+[直接打开链接卡模板](https://youjula.github.io/youjula-workbench-demo/?lang=zh&links=1#lunar-podcast) · [Try link cards](https://youjula.github.io/youjula-workbench-demo/?lang=en&links=1#lunar-podcast)
+
+打开[《月球来信》](https://youjula.github.io/youjula-workbench-demo/?lang=zh#lunar-podcast)，点 **试用链接卡**，选择「一个月亮，四种模样」。把卡片移到听众来信旁，改写简介，从卡片右侧的圆点拖到来信上建立连线。
+
+也可以直接把下表中的网址粘贴到画布上。三张示例卡使用预置插画和简介。其他 HTTP 或 HTTPS 网址会按域名生成封面，标题和简介可手动编辑。
+
+| 示例卡 · Sample card | 可粘贴的网址 · URL to paste |
 | --- | --- |
-| [播客创作者 · 月球来信](https://youjula.github.io/youjula-workbench-demo/#lunar-podcast) | 从一封听众来信出发，写出节目大纲和剪辑台本。 |
-| [产品经理 · 新功能上线](https://youjula.github.io/youjula-workbench-demo/#product-launch) | 把通勤读者的反馈整理成需求范围与验收标准。 |
-| [视觉设计师 · 海岸咖啡品牌](https://youjula.github.io/youjula-workbench-demo/#design-studio) | 对照字标、色样与杯套提案，准备第一次打样。 |
-| [研究生 · 城市夜间照明](https://youjula.github.io/youjula-workbench-demo/#research) | 阅读资料，确定研究问题，用模拟数据检验观察方法。 |
-| [旅行者 · 京都三日行](https://youjula.github.io/youjula-workbench-demo/#travel) | 按街区整理行程，搭配雨天备选路线和出发清单。 |
+| 京都漫步 · Kyoto on foot | `https://kyoto.travel/en/` |
+| 四图月相 · One Moon, four phases | `https://science.nasa.gov/moon/moon-phases/` |
+| 咖啡字标 · Lettering for Coast Coffee | `https://fonts.google.com/specimen/Fraunces` |
 
-## 用《月球来信》试一遍
+## 选择场景 · Choose a board
 
-1. 双击「听众来信」续写开场白，勾掉一项录制待办。
-2. 点「时间轴」记一条想法，再把它放到画布上。
-3. 在画板顶部搜索「月食」，试试从另一张画板引用资料。
-4. 点「导出 Markdown」下载当前画板的文稿。也可以先多选卡片，只整理所选内容。浏览器允许时，文稿也会复制到剪贴板。
+| 简体中文 | English |
+| --- | --- |
+| [播客创作者 · 月球来信](https://youjula.github.io/youjula-workbench-demo/?lang=zh#lunar-podcast) | [Podcaster · Moon Mail](https://youjula.github.io/youjula-workbench-demo/?lang=en#lunar-podcast) |
+| [产品经理 · 新功能上线](https://youjula.github.io/youjula-workbench-demo/?lang=zh#product-launch) | [Product manager · Offline Reading](https://youjula.github.io/youjula-workbench-demo/?lang=en#product-launch) |
+| [视觉设计师 · 海岸咖啡品牌](https://youjula.github.io/youjula-workbench-demo/?lang=zh#design-studio) | [Visual designer · Coast Coffee](https://youjula.github.io/youjula-workbench-demo/?lang=en#design-studio) |
+| [研究生 · 城市夜间照明](https://youjula.github.io/youjula-workbench-demo/?lang=zh#research) | [Graduate student · City Lights at Night](https://youjula.github.io/youjula-workbench-demo/?lang=en#research) |
+| [旅行者 · 京都三日行](https://youjula.github.io/youjula-workbench-demo/?lang=zh#travel) | [Traveler · Three Days in Kyoto](https://youjula.github.io/youjula-workbench-demo/?lang=en#travel) |
 
-内容仅保留在当前页面，刷新或重置后恢复示例。在线版不连接个人笔记库，不调用 AI 或抓取网页。外部链接由你点击后打开。
+想换个项目，用顶部的 **切换示例**。切换界面语言时，当前示例画板也会切到对应版本。中英文画板独立保存本页的编辑。
 
-这里仅发布网页体验版的静态文件。第三方组件许可见 [NOTICE.txt](NOTICE.txt)。
+- 双击便签写一段开场白，或从时间轴把闪念放到画板上。
+- 在中文体验中搜索「月食」，按 **Shift + Enter** 引用另一张画板上的资料。
+- 选中几张卡，点 **导出 Markdown**。不选卡片时会导出整张画板。
+
+> 刷新、关闭或重置页面都会清空编辑。请先导出要保留的文稿。体验版不连接个人笔记库，不调用 AI。生成链接卡时，网址留在浏览器中，点击原文链接才会访问目标网站。
+
+## English guide
+
+[Open Moon Mail](https://youjula.github.io/youjula-workbench-demo/?lang=en#lunar-podcast) on a desktop browser. No installation or sign-in is required.
+
+1. Click **Link cards** and pick **One Moon, four phases**. Edit its summary, then drag from the dot on the right edge to connect the card to Xiaoman’s letter. You can also paste any URL in the table above to add a sample. Other HTTP or HTTPS addresses get a locally drawn cover and editable title and summary.
+2. Double-click a note to write the opening, or capture an idea on the **Timeline**. Search for “eclipse” and press **Shift + Enter** to reference a note from another board.
+3. Use **Examples** to switch projects. Changing the interface language also switches the active example to its other edition. Chinese and English boards keep separate edits on this page.
+4. Click **Export Markdown** to download the selected cards or the whole board if nothing is selected.
+
+> Export before refreshing, closing or resetting the page. The demo never connects to your vault or calls AI. It builds link cards locally with no web scraping. Following a link opens the original site.
+
+[桌面版下载（需主仓库权限） · Desktop releases (private repository access required)](https://github.com/Youjula/obsidian-youjula-workbench/releases/latest) · [第三方许可 · Third-party notices](NOTICE.txt)
