@@ -1,4 +1,8 @@
-# Youjula Workbench · 在线体验
+# Youjula Workbench · Live demo
+
+**[Source & installation · 源码与安装](https://github.com/Youjula/youjula-workbench)** · [MIT](https://youjula.github.io/youjula-workbench-demo/NOTICE.txt) · [Feedback · 反馈](https://github.com/Youjula/youjula-workbench/issues)
+
+Turn notes, links and files into a Markdown draft with sources. Try five editable projects in your browser without signing in or installing Obsidian.
 
 **[中文体验](https://youjula.github.io/youjula-workbench-demo/?lang=zh)** · **[Try in English](https://youjula.github.io/youjula-workbench-demo/?lang=en)** · [English guide](#english-guide)
 
@@ -47,4 +51,4 @@
 
 > Export before refreshing, closing or resetting the page. The demo never connects to your vault or calls AI. It builds link cards locally with no web scraping. Following a link opens the original site.
 
-[桌面版下载（需主仓库权限） · Desktop releases (private repository access required)](https://github.com/Youjula/obsidian-youjula-workbench/releases/latest) · [第三方许可 · Third-party notices](NOTICE.txt)
+[下载桌面插件 · Download the desktop plugin](https://github.com/Youjula/youjula-workbench/releases/latest) · [第三方许可 · Third-party notices](https://youjula.github.io/youjula-workbench-demo/NOTICE.txt)
