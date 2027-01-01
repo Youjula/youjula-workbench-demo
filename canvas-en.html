@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="referrer" content="no-referrer">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none'">
+  <title>Infinite canvas and visual whiteboard for Obsidian | Youjula Workbench</title>
+  <meta name="description" content="Organize notes, links, tasks and PDFs on an infinite canvas. Reuse cards across boards and export Markdown with sources. Try five editable examples in your browser.">
+  <link rel="canonical" href="https://youjula.github.io/youjula-workbench-demo/canvas-en.html">
+  <link rel="alternate" hreflang="zh-Hans" href="https://youjula.github.io/youjula-workbench-demo/canvas.html">
+  <link rel="alternate" hreflang="en" href="https://youjula.github.io/youjula-workbench-demo/canvas-en.html">
+  <link rel="alternate" hreflang="x-default" href="https://youjula.github.io/youjula-workbench-demo/canvas-en.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Infinite canvas and visual whiteboard for Obsidian | Youjula Workbench">
+  <meta property="og:description" content="Organize notes, links, tasks and PDFs on an infinite canvas. Reuse cards across boards and export Markdown with sources. Try five editable examples in your browser.">
+  <meta property="og:url" content="https://youjula.github.io/youjula-workbench-demo/canvas-en.html">
+  <meta property="og:image" content="https://youjula.github.io/youjula-workbench-demo/art-moon.webp">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="tour.css">
+  <script defer src="tour.js"></script>
+</head>
+<body>
+<header class="wrap">
+  <a class="brand" href="#top"><img src="icon.svg" alt="" width="32" height="32">Youjula Workbench</a>
+  <nav aria-label="Main">
+    <a href="#examples">Examples</a>
+    <a href="#workflow">Features</a>
+    <a href="https://github.com/Youjula/youjula-workbench">GitHub</a>
+    <a class="language" href="canvas.html" lang="zh-CN">简体中文</a>
+  </nav>
+</header>
+<main id="top">
+  <section class="hero">
+    <div class="wrap intro">
+      <div class="lead">
+        <p class="eyebrow"><i></i>Obsidian desktop · Infinite canvas</p>
+        <h1>From a canvas<br><em>to a first draft.</em></h1>
+        <p class="sub">Connect notes, web pages and PDFs on a whiteboard. Turn selected cards into a Markdown draft with your headings, checklists and sources intact.</p>
+        <div class="actions">
+          <a class="primary" href="./?lang=en#lunar-podcast">Try a board <span aria-hidden="true">→</span></a>
+          <a class="secondary" href="https://community.obsidian.md/plugins/youjula-workbench">Get the plugin</a>
+        </div>
+        <p class="fine">Free and open source · Local files · AI optional</p>
+      </div>
+      <div class="preview">
+        <div class="switch" role="group" aria-label="Preview mode" hidden>
+          <button aria-pressed="true" aria-controls="canvas">Board</button>
+          <button aria-pressed="false" aria-controls="draft">Markdown</button>
+        </div>
+        <div class="surface">
+          <div id="canvas">
+            <svg aria-hidden="true" viewBox="0 0 600 330" preserveAspectRatio="none">
+              <defs><linearGradient id="wire"><stop stop-color="#675cef"/><stop offset="1" stop-color="#ee6f9b"/></linearGradient></defs>
+              <path d="M246 165 C313 165 284 76 337 76 M246 165 C313 165 284 253 337 253" fill="none" stroke="url(#wire)" stroke-width="2.2"/>
+            </svg>
+            <a class="card source" href="./?lang=en&amp;links=1#lunar-podcast">
+              <img src="art-moon.webp" width="960" height="660" alt="Moonrise over a radio telescope">
+              <small>NASA Science <span aria-hidden="true">↗</span></small>
+              <strong>Why does the Moon change shape?</strong>
+            </a>
+            <div class="card letter"><strong>Listener mail · Xiaoman</strong><p>“I saw the Moon over the playground after school. Does it work days too?”</p></div>
+            <div class="card tasks"><strong>Before we record</strong>
+              <label><input type="checkbox" checked><span>Pick a listener’s letter</span></label>
+              <label><input type="checkbox" ><span>Record the school bell</span></label>
+              <label><input type="checkbox" ><span>Bring a lamp and an orange</span></label>
+            </div>
+          </div>
+          <article id="draft" hidden>
+            <strong>Moon Mail.md</strong>
+            <pre><b># Moon Mail</b>
+
+<b>## Listener mail · Xiaoman</b>
+“I saw the Moon over the playground after school. Does it work days too?”
+Why does the Moon change shape? [^1]
+
+<b>## Before we record</b>
+<span id="task-lines"></span>
+
+<b>[^1]:</b> [Why does the Moon change shape?](https://science.nasa.gov/moon/moon-phases/)</pre>
+          </article>
+        </div>
+        <p class="hint" hidden>Tick a task, then switch to Markdown. <a href="https://github.com/Youjula/youjula-workbench/blob/main/extensions/obsidian-youjula-workbench/docs/showcase/moon-mail.en.md">Full draft ↗</a></p>
+      </div>
+    </div>
+  </section>
+  <section id="examples" class="wrap section">
+    <h2>Pick a board to try</h2>
+    <div class="cases">
+      <a class="example" href="./?lang=en#lunar-podcast">
+        <img src="art-moon.webp" alt="" width="960" height="660" loading="lazy">
+        <small>Podcasting</small><strong>Moon Mail<span aria-hidden="true">↗</span></strong>
+        <span>Turn a letter into an episode</span>
+      </a>
+      <a class="example" href="./?lang=en#product-launch">
+        <img src="art-reading.webp" alt="" width="960" height="660" loading="lazy">
+        <small>Product</small><strong>Offline Reading<span aria-hidden="true">↗</span></strong>
+        <span>Plan a pilot from user feedback</span>
+      </a>
+      <a class="example" href="./?lang=en#design-studio">
+        <img src="art-coffee.webp" alt="" width="960" height="660" loading="lazy">
+        <small>Design</small><strong>Coast Coffee<span aria-hidden="true">↗</span></strong>
+        <span>Compare ink and sleeve proofs</span>
+      </a>
+      <a class="example" href="./?lang=en#research">
+        <img src="art-night.webp" alt="" width="960" height="660" loading="lazy">
+        <small>Research</small><strong>City Lights at Night<span aria-hidden="true">↗</span></strong>
+        <span>Plan fieldwork with sample data</span>
+      </a>
+      <a class="example" href="./?lang=en#travel">
+        <img src="art-kyoto.webp" alt="" width="960" height="660" loading="lazy">
+        <small>Travel</small><strong>Three Days in Kyoto<span aria-hidden="true">↗</span></strong>
+        <span>Map a route and a rainy-day plan</span>
+      </a>
+    </div>
+    <p class="fine">The demo uses sample link cards and local covers. Switch projects freely and export your work before reloading.</p>
+  </section>
+  <section id="workflow" class="wrap section">
+    <h2>One note, two boards</h2>
+    <div class="feature">
+      <div>
+        <h3>Split an outline into cards</h3>
+        <p>Paste Markdown with section headings and choose Split into cards. Arrange decisions, tasks and references separately. Pack the details into a sub-board to keep the main board readable.</p>
+        <h3>Reference the original</h3>
+        <p>Press Ctrl + F on a different board and search for “Moon”. Enter takes you to the original. Shift + Enter references it here. Edit the letter once and both boards update.</p>
+        <h3>Draft just the section you need</h3>
+        <p>Select your research and checklist. Ctrl + Shift + E saves a Markdown draft in the vault and copies it to the clipboard when allowed. Use ⌘ on macOS.</p>
+      </div>
+      <a class="screen" href="board-en.png">
+        <img src="board-en.png" width="3324" height="1983" loading="lazy" alt="Moon Mail desktop board with sources, an outline, tasks and editing notes">
+        <span>Desktop screenshot · View full size ↗</span>
+      </a>
+    </div>
+    <div class="feature follow">
+      <div>
+        <h3>Find the idea you saved last week</h3>
+        <p>Save quick notes, links and images. Filter by status or tag, pick a day on the calendar heatmap and compare images in the gallery. Drag items from the inbox onto your board.</p>
+        <h3>Track the work behind the episode</h3>
+        <p>Choose Embed → New project dashboard to prioritize tasks, track recording steps and review progress. Check off a task and the underlying Markdown file updates in your vault.</p>
+        <h3>Review what goes to AI</h3>
+        <p>Ask a question with the star button on a card, or choose a model and review the context in the AI console. Bring a suggestion back to the board or turn it into tasks.</p>
+      </div>
+      <a class="screen" href="timeline-en.png">
+        <img src="timeline-en.png" width="2416" height="1358" loading="lazy" alt="Timeline gallery with a calendar heatmap">
+        <span>Timeline gallery · View full size ↗</span>
+      </a>
+    </div>
+  </section>
+  <section class="wrap section faq">
+    <h2>Before you install</h2>
+    <details><summary>Can I open a native Obsidian Canvas file?</summary><p>Workbench uses its own boards. Card notes live in your vault. The plugin stores layouts and connections separately and does not open or edit native .canvas files.</p></details>
+    <details><summary>What does the desktop plugin add?</summary><p>The desktop plugin saves to your vault, follows changes to embedded files and can retrieve titles, covers and readable text from websites. The demo never reads your vault, fetches web previews or calls AI.</p></details>
+    <details><summary>Do I need an account or a subscription?</summary><p>Boards, notes and Markdown export work offline for free. Web previews contact source sites. Optional AI can use a local model or a provider that charges for API access. Review the context before sending.</p></details>
+    <div class="actions">
+      <a class="primary" href="https://community.obsidian.md/plugins/youjula-workbench">Get the plugin ↗</a>
+      <a href="https://github.com/Youjula/youjula-workbench/blob/main/extensions/obsidian-youjula-workbench/docs/GUIDE.en.md">Read the guide ↗</a>
+    </div>
+    <p class="fine">Requires Obsidian desktop 1.12.3 or later. Search Community plugins for Youjula Workbench.</p>
+  </section>
+</main>
+<footer class="wrap"><strong>Youjula Workbench</strong><a href="https://github.com/Youjula/youjula-workbench">GitHub</a><a href="https://github.com/Youjula/youjula-workbench/releases/latest">Download ZIP</a><a href="NOTICE.txt">MIT</a></footer>
+</body>
+</html>

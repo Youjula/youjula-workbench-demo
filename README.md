@@ -2,6 +2,8 @@
 
 **[Source & installation · 源码与安装](https://github.com/Youjula/youjula-workbench)** · [MIT](https://youjula.github.io/youjula-workbench-demo/NOTICE.txt) · [Feedback · 反馈](https://github.com/Youjula/youjula-workbench/issues)
 
+[Obsidian 画布与高级画板介绍](https://youjula.github.io/youjula-workbench-demo/canvas.html) · [Explore the infinite canvas for Obsidian](https://youjula.github.io/youjula-workbench-demo/canvas-en.html) · [安装插件 · Community plugins](https://community.obsidian.md/plugins/youjula-workbench)
+
 Turn notes, links and files into a Markdown draft with sources. Try five editable projects in your browser without signing in or installing Obsidian.
 
 **[中文体验](https://youjula.github.io/youjula-workbench-demo/?lang=zh)** · **[Try in English](https://youjula.github.io/youjula-workbench-demo/?lang=en)** · [English guide](#english-guide)

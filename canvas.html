@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="referrer" content="no-referrer">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none'">
+  <title>Obsidian 画布与高级画板插件 | Youjula Workbench</title>
+  <meta name="description" content="在 Obsidian 里用无限画布整理笔记、网页、PDF 和待办。分节长文拆卡，跨画板引用，选中卡片导出带来源的 Markdown。在线试用五套中文示例画板。">
+  <link rel="canonical" href="https://youjula.github.io/youjula-workbench-demo/canvas.html">
+  <link rel="alternate" hreflang="zh-Hans" href="https://youjula.github.io/youjula-workbench-demo/canvas.html">
+  <link rel="alternate" hreflang="en" href="https://youjula.github.io/youjula-workbench-demo/canvas-en.html">
+  <link rel="alternate" hreflang="x-default" href="https://youjula.github.io/youjula-workbench-demo/canvas-en.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Obsidian 画布与高级画板插件 | Youjula Workbench">
+  <meta property="og:description" content="在 Obsidian 里用无限画布整理笔记、网页、PDF 和待办。分节长文拆卡，跨画板引用，选中卡片导出带来源的 Markdown。在线试用五套中文示例画板。">
+  <meta property="og:url" content="https://youjula.github.io/youjula-workbench-demo/canvas.html">
+  <meta property="og:image" content="https://youjula.github.io/youjula-workbench-demo/art-moon.webp">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="tour.css">
+  <script defer src="tour.js"></script>
+</head>
+<body>
+<header class="wrap">
+  <a class="brand" href="#top"><img src="icon.svg" alt="" width="32" height="32">Youjula Workbench</a>
+  <nav aria-label="页面导航">
+    <a href="#examples">示例画板</a>
+    <a href="#workflow">桌面功能</a>
+    <a href="https://github.com/Youjula/youjula-workbench">GitHub</a>
+    <a class="language" href="canvas-en.html" lang="en">English</a>
+  </nav>
+</header>
+<main id="top">
+  <section class="hero">
+    <div class="wrap intro">
+      <div class="lead">
+        <p class="eyebrow"><i></i>Obsidian 桌面版 · 无限画布</p>
+        <h1>从一张画板，<br><em>到一篇文稿。</em></h1>
+        <p class="sub">把网页、笔记和 PDF 放在同一张画布上。选中需要的卡片，按分组和连线导出 Markdown，保留待办进度和原文出处。</p>
+        <div class="actions">
+          <a class="primary" href="./?lang=zh#lunar-podcast">在线体验画板 <span aria-hidden="true">→</span></a>
+          <a class="secondary" href="https://community.obsidian.md/plugins/youjula-workbench">在 Obsidian 中安装</a>
+        </div>
+        <p class="fine">免费开源 · 本地保存 · 无需 AI 即可成稿</p>
+      </div>
+      <div class="preview">
+        <div class="switch" role="group" aria-label="切换预览" hidden>
+          <button aria-pressed="true" aria-controls="canvas">画板</button>
+          <button aria-pressed="false" aria-controls="draft">Markdown</button>
+        </div>
+        <div class="surface">
+          <div id="canvas">
+            <svg aria-hidden="true" viewBox="0 0 600 330" preserveAspectRatio="none">
+              <defs><linearGradient id="wire"><stop stop-color="#675cef"/><stop offset="1" stop-color="#ee6f9b"/></linearGradient></defs>
+              <path d="M246 165 C313 165 284 76 337 76 M246 165 C313 165 284 253 337 253" fill="none" stroke="url(#wire)" stroke-width="2.2"/>
+            </svg>
+            <a class="card source" href="./?lang=zh&amp;links=1#lunar-podcast">
+              <img src="art-moon.webp" width="960" height="660" alt="月亮升起，山间的射电望远镜指向夜空">
+              <small>NASA Science <span aria-hidden="true">↗</span></small>
+              <strong>月亮为什么会变形？</strong>
+            </a>
+            <div class="card letter"><strong>听众来信 · 小满</strong><p>“放学的时候，月亮就挂在操场上。它白天也上班吗？”</p></div>
+            <div class="card tasks"><strong>录制前的清单</strong>
+              <label><input type="checkbox" checked><span>选好听众来信</span></label>
+              <label><input type="checkbox" ><span>录一段放学铃声</span></label>
+              <label><input type="checkbox" ><span>准备台灯和橙子</span></label>
+            </div>
+          </div>
+          <article id="draft" hidden>
+            <strong>月球来信.md</strong>
+            <pre><b># 月球来信</b>
+
+<b>## 听众来信 · 小满</b>
+“放学的时候，月亮就挂在操场上。它白天也上班吗？”
+月亮为什么会变形？ [^1]
+
+<b>## 录制前的清单</b>
+<span id="task-lines"></span>
+
+<b>[^1]:</b> [月亮为什么会变形？](https://science.nasa.gov/moon/moon-phases/)</pre>
+          </article>
+        </div>
+        <p class="hint" hidden>试着勾选任务，再切换到 Markdown。 <a href="https://github.com/Youjula/youjula-workbench/blob/main/extensions/obsidian-youjula-workbench/docs/showcase/moon-mail.zh.md">看完整文稿 ↗</a></p>
+      </div>
+    </div>
+  </section>
+  <section id="examples" class="wrap section">
+    <h2>选一张画板，动手试试</h2>
+    <div class="cases">
+      <a class="example" href="./?lang=zh#lunar-podcast">
+        <img src="art-moon.webp" alt="" width="960" height="660" loading="lazy">
+        <small>播客策划</small><strong>月球来信<span aria-hidden="true">↗</span></strong>
+        <span>把听众来信变成剪辑台本</span>
+      </a>
+      <a class="example" href="./?lang=zh#product-launch">
+        <img src="art-reading.webp" alt="" width="960" height="660" loading="lazy">
+        <small>产品管理</small><strong>新功能上线<span aria-hidden="true">↗</span></strong>
+        <span>从通勤反馈列出验收标准</span>
+      </a>
+      <a class="example" href="./?lang=zh#design-studio">
+        <img src="art-coffee.webp" alt="" width="960" height="660" loading="lazy">
+        <small>视觉设计</small><strong>海岸咖啡品牌<span aria-hidden="true">↗</span></strong>
+        <span>对照油墨试色和杯套打样</span>
+      </a>
+      <a class="example" href="./?lang=zh#research">
+        <img src="art-night.webp" alt="" width="960" height="660" loading="lazy">
+        <small>课题研究</small><strong>城市夜间照明<span aria-hidden="true">↗</span></strong>
+        <span>用模拟数据设计夜间实地调查</span>
+      </a>
+      <a class="example" href="./?lang=zh#travel">
+        <img src="art-kyoto.webp" alt="" width="960" height="660" loading="lazy">
+        <small>旅行规划</small><strong>京都三日行<span aria-hidden="true">↗</span></strong>
+        <span>按街区安排路线和雨天备选</span>
+      </a>
+    </div>
+    <p class="fine">示例在浏览器中运行。可以切换项目，刷新前请导出文稿。链接卡使用预置模板或本地生成的封面。</p>
+  </section>
+  <section id="workflow" class="wrap section">
+    <h2>一份笔记，跨画板共用</h2>
+    <div class="feature">
+      <div>
+        <h3>把长文拆成卡片</h3>
+        <p>粘贴有分节标题的 Markdown，点「拆为 N 卡」。把结论、待办和参考资料分开排列。细节太多时，将相关卡片打包为子画板，主板上保留入口。</p>
+        <h3>引用原卡，改一次就够</h3>
+        <p>在另一张画板按 Ctrl + F 搜「月亮」，按 Enter 跳回原卡，或按 Shift + Enter 把它引用过来。修改听众来信，两张画板会一起更新。</p>
+        <h3>只导出需要的部分</h3>
+        <p>选中素材和待办，按 Ctrl + Shift + E。工作台把选区整理成 Markdown，保存到库里，并尝试复制到剪贴板。macOS 用 ⌘ 替代 Ctrl。</p>
+      </div>
+      <a class="screen" href="board.png">
+        <img src="board.png" width="3324" height="1983" loading="lazy" alt="桌面版月球来信画板，包含资料来源、分段表、任务与剪辑稿">
+        <span>桌面实拍 · 查看原图 ↗</span>
+      </a>
+    </div>
+    <div class="feature follow">
+      <div>
+        <h3>从时间轴找回当时的想法</h3>
+        <p>记下闪念、网址或图片，按日期、状态和标签筛选。月历热力图帮你回到记录当天，画廊方便对照封面。确定用途后，把待整理的内容拖上画板。</p>
+        <h3>把录制清单变成项目计划</h3>
+        <p>在「嵌入文件 → 新建项目控台」里排好待办优先级，跟进录制步骤和进度。每次勾选都会写回同一份 Markdown，也可以在 Obsidian 中直接编辑。</p>
+        <h3>选好材料，再让 AI 参与</h3>
+        <p>选好卡片后点星形按钮提问，或在 AI 控制台核对上下文、选择模型。把建议放回画布，或转成下一步的待办。</p>
+      </div>
+      <a class="screen" href="timeline.png">
+        <img src="timeline.png" width="1139" height="690" loading="lazy" alt="时间轴画廊与月历热力图">
+        <span>时间轴画廊 · 查看原图 ↗</span>
+      </a>
+    </div>
+  </section>
+  <section class="wrap section faq">
+    <h2>安装前，先了解这几点</h2>
+    <details><summary>它能编辑 Obsidian 原生画布吗？</summary><p>Youjula Workbench 是一款独立的 Obsidian 画板插件。卡片笔记保存在库里，布局和连线由工作台管理。它不会打开或改写原生 .canvas 文件。</p></details>
+    <details><summary>桌面版和在线体验有什么区别？</summary><p>桌面版会保存到笔记库，支持嵌入文件、跟随原文件更新，也会尝试从网页抓取标题、封面和正文。体验版不会访问你的笔记库，也不会抓取网页或调用 AI。</p></details>
+    <details><summary>需要账号或付费吗？</summary><p>创建画板、写笔记、导出文稿都可离线免费使用。网页预览会访问目标站点。你可以选择本地模型，或自行配置可能收费的 AI 服务。发送前可在控制台核对上下文。</p></details>
+    <div class="actions">
+      <a class="primary" href="https://community.obsidian.md/plugins/youjula-workbench">在 Obsidian 中安装 ↗</a>
+      <a href="https://github.com/Youjula/youjula-workbench/blob/main/extensions/obsidian-youjula-workbench/docs/GUIDE.zh-CN.md">查看使用指南 ↗</a>
+    </div>
+    <p class="fine">需要 Obsidian 桌面版 1.12.3 或更高版本。插件市场中搜索 Youjula Workbench。</p>
+  </section>
+</main>
+<footer class="wrap"><strong>Youjula Workbench</strong><a href="https://github.com/Youjula/youjula-workbench">GitHub</a><a href="https://github.com/Youjula/youjula-workbench/releases/latest">手动下载</a><a href="NOTICE.txt">MIT</a></footer>
+</body>
+</html>
