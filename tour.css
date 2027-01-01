@@ -135,7 +135,7 @@ h1 em { font-style: normal; color: var(--accent); }
 .tasks input:checked + span { text-decoration: line-through; color: var(--muted); }
 #draft { inset: 0 4%; padding: 2.5cqw 4cqw; overflow: auto; }
 #draft strong { display: block; border-bottom: 1px solid var(--line); padding-bottom: 1.4cqw; }
-#draft pre { margin-top: 1.6cqw; font: 2.1cqw/1.3 ui-monospace, Consolas, monospace; white-space: pre-wrap; overflow-wrap: anywhere; }
+#draft pre { margin-top: 1.6cqw; font: 2.1cqw/1.3 "Cascadia Code", Consolas, monospace; white-space: pre-wrap; overflow-wrap: anywhere; }
 #draft b, .hint a { color: var(--accent); }
 .hint { text-align: center; }
 .hint a:hover { text-decoration: underline; }
